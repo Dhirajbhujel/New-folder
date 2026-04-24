@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bitcoin Clicker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="caseContainer">
+  
+  <div class="caseBox">
+    <h3>₿5000 Case</h3>
+    <button id="openCaseBtn">Open Case (₿5000)</button>
+    <p id="caseResult">Op Case</p>
+  </div>
+
+  <div class="caseBox">
+    <h3>₿500 Mini Case</h3>
+    <button id="openMiniCaseBtn">Open Mini Case (₿500)</button>
+    <p id="miniCaseResult">Mini Case</p>
+  </div>
+
+</div>
+
+<div id="rebirthBox">
+  <h3>Rebirth</h3>
+  <button id="rebirthBtn">Rebirth (Requires Level 5)</button>
+  <p id="rebirthInfo">Rebirths: 0 | Multiplier: 1.0×</p>
+</div>
+
+<h1>Bitcoin Case Clicker</h1>
+<h2 id="level">Level: 1</h2>
+
+<!-- ⭐ LEADERBOARD ⭐ -->
+<div id="leaderboardBox">
+  <h3>Leaderboard</h3>
+  <div id="leaderboard">Loading...</div>
+</div>
+
+<!-- SHOP SECTION -->
+<div id="shop">
+  <h3>Shop</h3>
+
+  <button id="buyAuto">Buy Auto‑Miner (Cost: ₿100)</button>
+  <button id="buyBuff">Buy 2× Buff (Cost: ₿250)</button>
+  <button id="buySpeed">Auto‑Miner Speed (Cost: ₿250)</button>
+  
+  <p id="speedLevel">Speed: 1x</p>
+  <p id="autoCount">Auto‑Miner: 0</p>
+  <p id="buffStatus">Buff: Inactive</p>
+</div>
+
+<div id="orbitContainer">
+  <img id="money" src="https://logos-world.net/wp-content/uploads/2020/08/Bitcoin-Logo.png" alt="Bitcoin">
+</div>
+
+<div id="count">0</div>
+
+<button id="upgrade">Upgrade Click (Cost: ₿50)</button>
+
+<div id="coinFlipBox">
+  <h3>Coin Flip Bonus</h3>
+
+  <input id="coinAmount" type="number" placeholder="Enter amount">
+  
+  <button id="headsBtn">Heads</button>
+  <button id="tailsBtn">Tails</button>
+
+  <p id="coinResult">Double It Or Nothing</p>
+</div>
+
+<div id="casePopup" class="hidden">
+  <div id="caseWindow">
+    <h2>Opening Case...</h2>
+    <div id="spinner">Spinning...</div>
+    <p id="caseReward"></p>
+    <button id="closeCaseBtn">Close</button>
+  </div>
+</div>
+
+<div id="inventoryButton">Inventory</div>
+
+<div id="inventoryMenu" class="hidden">
+  <h2>Inventory</h2>
+
+  <div>Equipped Title: <span id="equippedTitle">None</span></div>
+  <div>Equipped Pet: <span id="equippedPet">None</span></div>
+  <div>Equipped Pickaxe: <span id="equippedPickaxe">None</span></div>
+  <div>Equipped Theme: <span id="equippedTheme">None</span></div>
+
+
+
+  <div class="invOption" data-type="titles">Titles</div>
+  <div class="invOption" data-type="pets">Pets</div>
+  <div class="invOption" data-type="pickaxes">Pickaxe Skins</div>
+  <div class="invOption" data-type="themes">Themes</div>
+
+  <button id="closeInventory">Close</button>
+</div>
+
+<div id="inventorySubMenu" class="hidden">
+  <h2 id="subMenuTitle"></h2>
+  <div id="subMenuContent"></div>
+  <button id="closeSubMenu">Back</button>
+</div>
+
+<!-- ⭐ USERNAME POPUP (MOVED ABOVE SCRIPT) ⭐ -->
+<div id="usernamePopup" class="hidden">
+  <div id="usernameWindow">
+    <h2>Enter Username</h2>
+    <input id="usernameInput" type="text" placeholder="Your username">
+    <button id="saveUsernameBtn">Save</button>
+  </div>
+</div>
+<!-- ⭐ END POPUP ⭐ -->
+
+<!-- ⭐ FIREBASE ⭐ -->
+<!-- Firebase libraries -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+<!-- Your private config (ignored by GitHub) -->
+<script src="firebaseConfig.js"></script>
+
+<!-- Your main code -->
+<script src="script.js"></script>
+
+
+</body>
+</html>
